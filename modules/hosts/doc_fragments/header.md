@@ -1,13 +1,14 @@
-# Terraform Module for Hosts on ENTER_INFRA_PROVIDER
+# Terraform Module for OpenStack Hosts
 
-> [!IMPORTANT]  
-> This readme is automation generated using the [`terraform-docs`](https://terraform-docs.io/) command with the static contenta taken from [doc_fragments/header.md](doc_fragments/header.md)
-
-The `hosts` module contains resource files to provision and manage <ENTER_INFRA_PROVIDER> instances with flexible configuration options for compute resources, storage volumes, and networking. This module is designed for Cloudera on premise infrastructure deployments on <ENTER_INFRA_PROVIDER>.
+The `hosts` module contains resource files to provision and manage OpenStack Virtual Machine instances with flexible configuration options for compute resources, storage volumes. This module is designed for Cloudera on premise infrastructure deployments on OpenStack.
 
 ## Key Features
 
-<ENTER_KEY_FEATURES>
+- **Flexible VM Provisioning**: Create multiple instances with configurable naming patterns, support for availability zones, and customizable flavors and images.
+- **Network Configuration**: Support for multiple networks, fixed IPs, floating IPs, and security groups.
+- **Storage Management**: Customizable root volume settings (size, type, deletion policy) and support for attaching additional volumes with configurable device paths and mount points.
+- **Resource Tagging**: Apply metadata/tags to all provisioned resources.
+- **Comprehensive Outputs**: Returns detailed instance information including IPs and attached volumes.
 
 ## Usage
 

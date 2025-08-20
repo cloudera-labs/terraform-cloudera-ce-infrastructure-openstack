@@ -12,9 +12,19 @@
 # See the License for the specific language governing permissions and
 # limitations under the License.
 
-# <ENTER_REQUIRED_INPUT_VALUES>
 
-# ------- Global Settings -------
-name_prefix = "<ENTER_VALUE>"
+# ------- Required variables -------
+ssh_key_pair = "my-openstack-keypair"
 
-# ------- Cloud Settings -------
+# ------- Optional variables (defaults shown) -------
+instance_name           = "example-vm"
+instance_count          = 1
+flavor_name             = "m1.small"
+image_name             = "ubuntu-20.04"
+external_network_name  = "external"
+internal_network_name  = "internal"
+security_groups        = ["default", "web-sg"]
+assign_floating_ip     = true
+root_volume_size       = 20
+volume_type            = null
+environment            = "development"
